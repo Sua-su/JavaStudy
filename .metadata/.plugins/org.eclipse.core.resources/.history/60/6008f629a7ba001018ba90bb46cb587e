@@ -1,0 +1,21 @@
+package p1106;
+
+import javax.swing.JFrame;
+import javax.swing.JPanel;
+
+public class Calculaotr extends JFrame{
+	
+	//생성자 
+	public Calculaotr(String title) {
+		this.setTitle(title);
+		this.setSize(600, 400);
+		
+		this.setVisible(true);
+		
+		//3개의 패널을 생성한다. 상, 중, 하
+		JPanel topPanel;
+		Jpanel middlePanel;
+		Jpanel buttomPanel;
+	}
+
+}

@@ -1,0 +1,8 @@
+package p1106;
+
+public class ABB {
+
+	public static void main(String[] args) {
+		Calculaotr c = new Calculaotr2("Hong");
+	}
+}

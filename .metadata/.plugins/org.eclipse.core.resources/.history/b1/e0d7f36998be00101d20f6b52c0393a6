@@ -1,0 +1,13 @@
+package NewP251111;
+
+import javax.swing.JFrame;
+
+public class MyFrame extends extends JFrame {
+	
+	
+
+	public static void main(String[] args) {
+
+	}
+
+}

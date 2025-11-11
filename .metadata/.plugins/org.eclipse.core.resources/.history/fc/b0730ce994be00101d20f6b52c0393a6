@@ -1,0 +1,24 @@
+package p251111;
+
+import javax.swing.JFrame;
+
+public class MyFrame extends JFrame {
+	
+	
+	//생성자
+	MyFrame() {
+		// 프레임 타이틀을 설정한다.
+		this.setTitle("Su");
+		//프레임의 크기를 설정한ㄴ다.
+		this.setSize(400,200);
+		
+		//패널 각체를 생성한다.
+		Jpanel panel = new JPanel();
+		//패널을 프레임에 추가한다
+		this.add(panel);
+		
+		JButton Btn = new JButton("Click Me");
+		this.add(panel);
+	}
+
+}

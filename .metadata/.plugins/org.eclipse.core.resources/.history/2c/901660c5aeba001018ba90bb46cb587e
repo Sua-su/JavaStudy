@@ -1,0 +1,99 @@
+package p1106;
+
+import java.awt.Color;
+import java.awt.Font;
+
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+import javax.swing.JTextField;
+
+public class Calculaotr extends JFrame{
+	
+	//생성자 
+	public Calculaotr(String title1) {
+		this.setTitle(title1);
+		this.setSize(600, 400);
+		
+		//setLayout(new FlowLayout());
+		
+		//3개의 패널을 생성한다. 상, 중, 하
+		JPanel topPanel = new JPanel();
+		topPanel.setBounds(0, 0, 600, 60);
+		topPanel.setBackground(new Color(255,0,0));
+		
+		JPanel middlePanelOne = new JPanel();
+		middlePanelOne.setBounds(0, 60, 600, 100);
+		middlePanelOne.setBackground(new Color(255,255,0));
+
+		JPanel middlePanelTwo = new JPanel();
+		middlePanelTwo.setBounds(0, 120, 600, 100);
+		middlePanelTwo.setBackground(new Color(0,255,0));
+
+		
+		JPanel middlePanelThree = new JPanel();
+		middlePanelThree.setBounds(0, 180, 600, 100);
+		middlePanelThree.setBackground(new Color(0,0,255));
+
+		
+		JPanel buttomPanel = new JPanel();
+		buttomPanel.setBounds(0,240,600,140);
+		buttomPanel.setBackground(new Color(255,255,255));
+		
+		//topPanel에 계산기 레이블만 추가한다.
+		JLabel title = new JLabel("계산기", JLabel.CENTER);
+		//폰트 
+		Font font = new Font("명조체", Font.BOLD, 30);
+		title.setFont(font);
+		
+		
+		//색상
+		//title.setForeground(Color.red);
+		Color c =new Color(255, 0, 0);
+		title.setForeground(c);
+		
+		
+		topPanel.add(title);
+		
+		//패널을 프레임에 추가한다.
+		this.add(topPanel);
+		
+		
+		//middle패널에 숫자를 입력 할 수 있는 텍스트 필드 2개를 추가한다.
+		JTextField num1TXField = new JTextField(5);
+		JTextField num2TXField = new JTextField(5);
+		middlePanelOne.add(num1TXField);
+		middlePanelOne.add(num2TXField);
+		
+		this.add(topPanel);
+		this.add(middlePanelOne);
+		this.add(middlePanelTwo);
+		this.add(middlePanelThree);
+		this.add(buttomPanel);
+		
+		
+		
+		this.setVisible(true);
+		
+		
+		
+		
+		
+		
+	}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

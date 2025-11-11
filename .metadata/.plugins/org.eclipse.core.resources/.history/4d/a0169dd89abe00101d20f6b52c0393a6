@@ -1,0 +1,43 @@
+package NewP251111;
+
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+
+import javax.swing.JButton;
+import javax.swing.JFrame;
+import javax.swing.JPanel;
+
+public class MyFrame extends JFrame {	
+	
+    private int count = 0; // 클릭 횟수 저장 변수
+
+    MyFrame() {
+        // 패널과 버튼 생성
+        JPanel panel = new JPanel();
+        JButton button = new JButton("Click Me: 0");
+
+        // 패널 및 버튼 추가
+        this.add(panel);
+        panel.add(button);
+
+        // 버튼 클릭 리스너 등록
+        button.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {
+                count++;
+                button.setText("Click Me: " + count);
+            }
+        });
+
+        // 프레임 설정
+        this.setTitle("Click Counter");
+        this.setSize(300, 150);
+        this.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        this.setVisible(true);
+    }
+
+    // 실행용 main 메서드
+    public static void main(String[] args) {
+        new MyFrame();
+    }
+}

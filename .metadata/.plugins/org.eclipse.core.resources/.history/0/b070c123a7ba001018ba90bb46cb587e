@@ -1,0 +1,14 @@
+package p1106;
+
+import javax.swing.JFrame;
+
+public class Calculaotr extends JFrame{
+	
+	public Calculaotr(String title) {
+		this.setTitle(title);
+		this.setSize(600, 400);
+		
+		this.setVisible(true);
+	}
+
+}

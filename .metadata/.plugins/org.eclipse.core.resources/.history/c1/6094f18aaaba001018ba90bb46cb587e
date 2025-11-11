@@ -1,0 +1,44 @@
+package p1106;
+
+import java.awt.Color;
+import java.awt.Font;
+
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+
+public class Calculaotr extends JFrame{
+	
+	//생성자 
+	public Calculaotr(String title1) {
+		this.setTitle(title1);
+		this.setSize(600, 400);
+		
+		this.setVisible(true);
+		
+		//3개의 패널을 생성한다. 상, 중, 하
+		JPanel topPanel = new JPanel();
+		JPanel middlePanel = new JPanel();
+		JPanel buttomPanel = new JPanel();
+		
+		
+		//topPanel에 계산기 레이블만 추가한다.
+		JLabel title = new JLabel("계산기", JLabel.CENTER);
+		//폰트 
+		Font font = new Font("명조체", Font.BOLD, 30);
+		title.setFont(font);
+		//색상
+		title.setForeground(Color.red);
+		
+		topPanel.add(title);
+		
+		//패널을 프레임에 추가한다.
+		this.add(topPanel);
+		
+		
+		
+		
+		
+	}
+
+}

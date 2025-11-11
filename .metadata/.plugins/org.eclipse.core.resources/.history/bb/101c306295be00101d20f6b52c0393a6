@@ -1,0 +1,40 @@
+package p251111;
+
+import javax.swing.JFrame;
+import javax.swing.JButton;
+import javax.swing.JPanel;
+
+public class MyFrame extends JFrame {
+
+    // 생성자
+    MyFrame() {
+        // 프레임 타이틀 설정
+        this.setTitle("Su");
+
+        // 프레임 크기 설정
+        this.setSize(400, 200);
+
+        // 프로그램 종료 시 프레임 닫기
+        this.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+
+        // 패널 객체 생성
+        JPanel panel = new JPanel();
+
+        // 버튼 생성
+        JButton button = new JButton("Click Me");
+
+        // 버튼을 패널에 추가
+        panel.add(button);
+
+        // 패널을 프레임에 추가
+        this.add(panel);
+
+        // 프레임 보이기
+        this.setVisible(true);
+    }
+
+    // main 메서드 추가 (실행용)
+    public static void main(String[] args) {
+        new MyFrame();
+    }
+}

@@ -1,0 +1,12 @@
+package NewP251111;
+
+import java.lang.Object.extend;
+
+public class MyFrame extends extend {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
