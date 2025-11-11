@@ -43,7 +43,7 @@ class MyListener implements ActionListener{
         MyListener myListener = new MyListener();
         //버튼에 액션이벤트가 발생했을 때 이벤트 처리하는 객체(MyListener)의 actionPerFormed 메소드를 실행해라.
         button.addActionListener(myListener);
-        
+        	
 
         this.setVisible(true);
     }
